@@ -1,8 +1,8 @@
-@import url("https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
-  --main-font: "Dela Gothic One", sans-serif;
-  --second-font: "Montserrat", sans-serif;
+  --main-font: 'Dela Gothic One', sans-serif;
+  --second-font: 'Montserrat', sans-serif;
 
   --main-image: url(assets/main.webp);
   --second-image: url(assets/second.jpg);
@@ -27,7 +27,7 @@ html,
 body {
   height: 100vh;
   margin: 0;
-  overflow-x:hidden;
+  overflow-x: hidden;
 }
 
 body {
@@ -37,7 +37,7 @@ body {
 }
 
 body::before {
-  content: "";
+  content: '';
   display: grid;
   height: 100vh;
   width: 100vw;
@@ -49,15 +49,18 @@ body::before {
 }
 
 body::after {
-  content: "";
+  content: '';
   display: grid;
   position: absolute;
   height: 100vh;
   width: 100vw;
   margin: 0;
-  background: radial-gradient(circle, transparent 20%, #0a0a0a 90%),
+  background:
+    radial-gradient(circle, transparent 20%, #0a0a0a 90%),
     radial-gradient(#fff8 12% 13%, transparent 14%);
-  background-size: 100% 100%, 12px 12px;
+  background-size:
+    100% 100%,
+    12px 12px;
 }
 
 h1 {
@@ -65,7 +68,7 @@ h1 {
   margin: -27px 0px 0px 0px;
   font-size: 64px;
   font-weight: 400;
-  height:80px;
+  height: 80px;
   font-family: var(--main-font);
   letter-spacing: 9.85px;
   transition: var(--hover-time);
@@ -116,10 +119,14 @@ strong {
   width: 1024px;
   border-radius: 6px;
   background: var(--third-color);
-  background-image: linear-gradient(-45deg, var(--third-color), transparent),
+  background-image:
+    linear-gradient(-45deg, var(--third-color), transparent),
     linear-gradient(var(--sc-opacity) 1px, transparent 1px),
     linear-gradient(90deg, var(--sc-opacity) 1px, transparent 1px);
-  background-size: 100% 100%, 16px 16px, 16px 16px;
+  background-size:
+    100% 100%,
+    16px 16px,
+    16px 16px;
 }
 
 .main-image {
@@ -128,8 +135,9 @@ strong {
   display: grid;
   height: 592px;
   width: 352px;
-  background-image: linear-gradient(to top, #000 20%, transparent),
-    linear-gradient(#0009, #0009), var(--main-image);
+  background-image:
+    linear-gradient(to top, #000 20%, transparent), linear-gradient(#0009, #0009),
+    var(--main-image);
   background-size: 190%;
   background-position: 50% 75%;
   border-radius: 3px;
@@ -142,12 +150,14 @@ strong {
   &:hover {
     scale: 1.1;
     rotate: -5deg;
-    box-shadow: var(--border-shadow), -16px 16px 16px #0009;
+    box-shadow:
+      var(--border-shadow),
+      -16px 16px 16px #0009;
     transition: var(--hover-time);
   }
 
   &:after {
-    content: "";
+    content: '';
     display: block;
     height: 100%;
     width: 100%;
@@ -166,7 +176,7 @@ strong {
 }
 
 .sub-container {
-  margin:4px 0px 4px 0px;
+  margin: 4px 0px 4px 0px;
   display: flex;
   gap: 16px;
   align-items: center;
@@ -213,7 +223,7 @@ strong {
 }
 
 .logo-image-con {
-  margin:16px 0px 8px 0px;
+  margin: 16px 0px 8px 0px;
   display: flex;
   justify-content: space-between;
   height: 128px;
@@ -235,8 +245,9 @@ strong {
   display: flex;
   height: 128px;
   width: 463px;
-  background: linear-gradient(-45deg, #000 40%, transparent),
-    linear-gradient(#0009, #0009), var(--second-image);
+  background:
+    linear-gradient(-45deg, #000 40%, transparent), linear-gradient(#0009, #0009),
+    var(--second-image);
   background-size: 300%;
   background-position: 53.5% 37%;
   border-radius: 3px;
@@ -249,12 +260,14 @@ strong {
   &:hover {
     scale: 1.1;
     rotate: 5deg;
-    box-shadow: var(--border-shadow), 16px 16px 16px #0006;
+    box-shadow:
+      var(--border-shadow),
+      16px 16px 16px #0006;
     transition: var(--hover-time);
   }
 
   &:after {
-    content: "";
+    content: '';
     display: block;
     height: 100%;
     width: 100%;
@@ -310,8 +323,9 @@ strong {
   display: flex;
   height: 165px;
   width: 235px;
-  background: linear-gradient(-45deg, #000 40%, transparent),
-    linear-gradient(#0009, #0009), var(--third-image);
+  background:
+    linear-gradient(-45deg, #000 40%, transparent), linear-gradient(#0009, #0009),
+    var(--third-image);
   background-size: 120%;
   background-position: 48%;
   border: var(--border);
@@ -324,18 +338,20 @@ strong {
   &:hover {
     scale: 1.1;
     rotate: -5deg;
-    box-shadow: var(--border-shadow), -16px 16px 16px #0005;
+    box-shadow:
+      var(--border-shadow),
+      -16px 16px 16px #0005;
     transition: var(--hover-time);
   }
 
   &:after {
-    content: "";
+    content: '';
     display: block;
     height: 100%;
     width: 100%;
     background: var(--noise);
     opacity: 48%;
-    background-size:10%;
+    background-size: 10%;
     mix-blend-mode: overlay;
     pointer-events: none;
   }
@@ -350,9 +366,9 @@ strong {
   overflow: hidden;
 
   &:nth-child(1) {
-    background: linear-gradient(-45deg, #000 36%, transparent),
-      linear-gradient(#0008, #0008),
-      url(assets/team1.jpg);
+    background:
+      linear-gradient(-45deg, #000 36%, transparent),
+      linear-gradient(#0008, #0008), url(assets/team1.jpg);
     background-size: cover;
     background-blend-mode: color, overlay, normal;
 
@@ -367,7 +383,7 @@ strong {
     }
 
     &:after {
-      content: "";
+      content: '';
       display: block;
       height: 100%;
       width: 100%;
@@ -379,9 +395,9 @@ strong {
   }
 
   &:nth-child(3) {
-    background: linear-gradient(-45deg, #000 36%, transparent),
-      linear-gradient(#0008, #0008),
-      url(assets/team2.jpg);
+    background:
+      linear-gradient(-45deg, #000 36%, transparent),
+      linear-gradient(#0008, #0008), url(assets/team2.jpg);
     background-size: 140%;
     background-position: 50% 50%;
     background-blend-mode: color, overlay, normal;
@@ -396,7 +412,7 @@ strong {
     }
 
     &:after {
-      content: "";
+      content: '';
       display: block;
       height: 100%;
       width: 100%;
@@ -408,7 +424,8 @@ strong {
   }
 
   &:nth-child(5) {
-    background: linear-gradient(-45deg, #000 36%, transparent),
+    background:
+      linear-gradient(-45deg, #000 36%, transparent),
       linear-gradient(#0008, #0008), url(assets/team3.jpg);
     background-size: cover;
     background-blend-mode: color, overlay, normal;
@@ -422,7 +439,7 @@ strong {
     }
 
     &:after {
-      content: "";
+      content: '';
       display: block;
       height: 100%;
       width: 100%;
@@ -434,9 +451,9 @@ strong {
   }
 
   &:nth-child(7) {
-    background: linear-gradient(-45deg, #000 36%, transparent),
-      linear-gradient(#0008, #0008),
-      url(assets/team4.webp);
+    background:
+      linear-gradient(-45deg, #000 36%, transparent),
+      linear-gradient(#0008, #0008), url(assets/team4.webp);
     background-size: cover;
     background-blend-mode: color, overlay, normal;
     transition: var(--hover-time);
@@ -449,7 +466,7 @@ strong {
     }
 
     &:after {
-      content: "";
+      content: '';
       display: block;
       height: 100%;
       width: 100%;
@@ -483,7 +500,7 @@ strong {
 }
 
 .anime-name {
-  margin:-8px 0px 2px 0px;
+  margin: -8px 0px 2px 0px;
   display: flex;
   align-items: center;
   justify-content: space-between;
